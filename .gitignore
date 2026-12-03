@@ -10,3 +10,7 @@ venv/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Java build output
+/out/
+*.class
